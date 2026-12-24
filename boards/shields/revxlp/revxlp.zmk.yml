@@ -1,0 +1,8 @@
+file_format: "1"
+id: revxlp
+name: RevXLP
+type: shield
+url: https://gitlab.com/lpgalaxy/revxlp
+requires: [seeed_xiao]
+features:
+  - keys

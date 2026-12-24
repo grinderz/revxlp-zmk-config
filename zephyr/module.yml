@@ -1,0 +1,4 @@
+name: revxlp42-choc
+build:
+  settings:
+    board_root: .

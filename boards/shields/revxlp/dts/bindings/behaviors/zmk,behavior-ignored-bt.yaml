@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: MIT
+
+description: Consume Bluetooth keys on wired RevXLP controllers
+
+compatible: "zmk,behavior-ignored-bt"
+
+include: [behavior-metadata.yaml, macro_base.yaml]
+
+properties:
+  "#binding-cells":
+    type: int
+    required: true
+    const: 2
+
+# Accept the same two cells as &bt in the shared keymap. ZMK exports only
+# param1 and param2 to Studio. Leave both at zero for the no-op macro so
+# Studio can write these bindings back without invalid Bluetooth arguments.
+binding-cells:
+  - ignored_command
+  - ignored_profile

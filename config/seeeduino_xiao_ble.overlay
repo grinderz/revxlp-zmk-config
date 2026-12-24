@@ -1,0 +1,8 @@
+/*
+ * Zephyr 3.5 declares a GD25Q16 at CS0. ZMK adds the P25Q16H measured
+ * on this board (85 60 15) at the same address. Keep only the latter.
+ * Apply this to settings_reset too, which skips the RevXLP shield.
+ */
+&qspi {
+	/delete-node/ gd25q16@0;
+};

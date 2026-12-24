@@ -1,3 +1,4 @@
+#define REVXLP_BLE
 
 &spi2_default {
 	group1 {
